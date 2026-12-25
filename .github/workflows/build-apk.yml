@@ -74,4 +74,4 @@ jobs:
           name: Awaaz Boost APK (Latest)
           body: Direct installable Android APK for Awaaz Boost.
           files: app/build/outputs/apk/debug/AwaazBoost.apk
-          make_latest: true
+          make_latest: 'true'
