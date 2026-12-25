@@ -1,0 +1,230 @@
+<resources>
+    <string name="app_name">आवाज़ बूस्ट</string>
+    <string name="app_name_en">Sound Boost</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">वॉल्यूम बूस्ट सेवा</string>
+    <string name="notif_channel_desc">अन्य ऐप्स चलाते समय वॉल्यूम बूस्ट सक्रिय रखता है।</string>
+    <string name="notif_title">आवाज़ बूस्ट • %1$d%%</string>
+    <string name="notif_title_en">Sound Boost • %1$d%%</string>
+    <string name="notif_text_active">बूस्ट सक्रिय (+%1$.1f dB अतिरिक्त गेन)</string>
+    <string name="notif_text_active_en">Boost active (+%1$.1f dB extra gain)</string>
+    <string name="notif_text_idle">सामान्य मोड • कोई अतिरिक्त बूस्ट नहीं</string>
+    <string name="notif_text_idle_en">Normal mode • No extra boost</string>
+    <string name="notif_action_reset">रीसेट</string>
+    <string name="notif_action_reset_en">Reset</string>
+    <string name="notif_action_stop">बंद करें</string>
+    <string name="notif_action_stop_en">Stop</string>
+
+    <!-- Navigation -->
+    <string name="nav_boost">बूस्ट</string>
+    <string name="nav_boost_en">Boost</string>
+    <string name="nav_eq">इक्वलाइज़र</string>
+    <string name="nav_eq_en">Equalizer</string>
+    <string name="nav_mixer">वॉल्यूम</string>
+    <string name="nav_mixer_en">Volumes</string>
+
+    <!-- Output Devices -->
+    <string name="output_speaker">फ़ोन स्पीकर</string>
+    <string name="output_speaker_en">Speaker</string>
+    <string name="output_wired">वायर्ड हेडफ़ोन</string>
+    <string name="output_wired_en">Wired Headset</string>
+    <string name="output_bluetooth">ब्लूटूथ ऑडियो</string>
+    <string name="output_bluetooth_en">Bluetooth</string>
+    <string name="output_usb">USB ऑडियो</string>
+    <string name="output_usb_en">USB Audio</string>
+    <string name="output_earpiece">ईयरपीस</string>
+    <string name="output_earpiece_en">Earpiece</string>
+
+    <!-- Status Badges -->
+    <string name="status_boost_active">बूस्ट चालू</string>
+    <string name="status_boost_active_en">Boost On</string>
+    <string name="status_boost_off">बूस्ट बंद</string>
+    <string name="status_boost_off_en">Boost Off</string>
+    <string name="status_engine_global">ग्लोबल इंजन</string>
+    <string name="status_engine_global_en">Global Engine</string>
+    <string name="status_engine_system">टेस्ट टोन + सिस्टम</string>
+    <string name="status_engine_system_en">Sample + System</string>
+    <string name="status_caution_zone">उच्च आवाज़ • सावधानी</string>
+    <string name="status_caution_zone_en">High Output • Caution</string>
+    <string name="status_peak_zone">अधिकतम सुरक्षा स्तर</string>
+    <string name="status_peak_zone_en">Peak Safety Zone</string>
+    <string name="status_safe_zone">सुरक्षित रेंज</string>
+    <string name="status_safe_zone_en">Safe Range</string>
+
+    <!-- Boost Screen -->
+    <string name="dial_hint">घुमाकर आवाज़ बढ़ाएँ</string>
+    <string name="dial_hint_en">Drag dial to boost audio</string>
+    <string name="extra_boost_label">अतिरिक्त बूस्ट</string>
+    <string name="extra_boost_label_en">Extra Boost</string>
+    <string name="gain_label">गेन</string>
+    <string name="gain_label_en">Gain</string>
+    <string name="safety_cap_badge">सीमा %1$d%%</string>
+    <string name="safety_cap_badge_en">Cap %1$d%%</string>
+    <string name="step_off">ऑफ</string>
+    <string name="step_off_en">Off</string>
+    <string name="step_max">मैक्स</string>
+    <string name="step_max_en">Max</string>
+    <string name="media_volume_label">मीडिया वॉल्यूम</string>
+    <string name="media_volume_label_en">Media Volume</string>
+    <string name="media_low_hint">फ़ोन का वॉल्यूम कम है — बेहतर बूस्ट के लिए बढ़ाएँ</string>
+    <string name="media_low_hint_en">Phone volume is low — raise it for stronger boost</string>
+    <string name="media_max_btn">फुल करें</string>
+    <string name="media_max_btn_en">Set 100%</string>
+    <string name="test_tone_play">आवाज़ टेस्ट करें</string>
+    <string name="test_tone_play_en">Test Sound</string>
+    <string name="test_tone_stop">टेस्ट रोकें</string>
+    <string name="test_tone_stop_en">Stop Test</string>
+    <string name="test_tone_subtitle">तुरंत बूस्ट और बास का फ़र्क़ सुनें</string>
+    <string name="test_tone_subtitle_en">Hear real-time boost &amp; EQ difference</string>
+    <string name="presets_title">साउंड प्रीसेट</string>
+    <string name="presets_title_en">Sound Presets</string>
+    <string name="power_on_cd">बूस्ट चालू या बंद करें</string>
+    <string name="power_on_cd_en">Toggle audio boost power</string>
+    <string name="settings_cd">सेटिंग्स खोलें</string>
+    <string name="settings_cd_en">Open settings</string>
+    <string name="mute_cd">म्यूट या अनम्यूट करें</string>
+    <string name="mute_cd_en">Mute or unmute</string>
+
+    <!-- Presets -->
+    <string name="preset_normal">सामान्य</string>
+    <string name="preset_normal_en">Normal</string>
+    <string name="preset_music">म्यूज़िक</string>
+    <string name="preset_music_en">Music</string>
+    <string name="preset_movie">मूवी</string>
+    <string name="preset_movie_en">Movie</string>
+    <string name="preset_voice">वॉइस</string>
+    <string name="preset_voice_en">Voice</string>
+    <string name="preset_bass">बास</string>
+    <string name="preset_bass_en">Bass</string>
+    <string name="preset_max">मैक्स</string>
+    <string name="preset_max_en">Max</string>
+    <string name="preset_custom">कस्टम</string>
+    <string name="preset_custom_en">Custom</string>
+
+    <!-- Equalizer Screen -->
+    <string name="eq_title">साउंड शेपिंग</string>
+    <string name="eq_title_en">Sound Shaping</string>
+    <string name="bass_boost_title">बास बूस्ट</string>
+    <string name="bass_boost_title_en">Bass Boost</string>
+    <string name="bass_boost_sub">गहरा लो-एंड पंच</string>
+    <string name="bass_boost_sub_en">Deep low-end punch</string>
+    <string name="virtualizer_title">3D सराउंड</string>
+    <string name="virtualizer_title_en">3D Surround</string>
+    <string name="virtualizer_sub">चौड़ा स्टीरियो साउंड</string>
+    <string name="virtualizer_sub_en">Wide spatial stage</string>
+    <string name="eq_bands_title">5-बैंड इक्वलाइज़र</string>
+    <string name="eq_bands_title_en">5-Band Equalizer</string>
+    <string name="eq_reset">फ़्लैट करें</string>
+    <string name="eq_reset_en">Reset Flat</string>
+
+    <!-- Mixer / Volumes Screen -->
+    <string name="mixer_title">सभी वॉल्यूम चैनल</string>
+    <string name="mixer_title_en">All Volume Channels</string>
+    <string name="stream_media">मीडिया</string>
+    <string name="stream_media_en">Media</string>
+    <string name="stream_ring">रिंगटोन</string>
+    <string name="stream_ring_en">Ringtone</string>
+    <string name="stream_alarm">अलार्म</string>
+    <string name="stream_alarm_en">Alarm</string>
+    <string name="stream_notification">नोटिफिकेशन</string>
+    <string name="stream_notification_en">Notifications</string>
+    <string name="stream_call">कॉल आवाज़</string>
+    <string name="stream_call_en">Voice Call</string>
+    <string name="ringer_mode_title">रिंगर मोड</string>
+    <string name="ringer_mode_title_en">Ringer Mode</string>
+    <string name="ringer_normal">सामान्य</string>
+    <string name="ringer_normal_en">Normal</string>
+    <string name="ringer_vibrate">वाइब्रेट</string>
+    <string name="ringer_vibrate_en">Vibrate</string>
+    <string name="ringer_silent">साइलेंट</string>
+    <string name="ringer_silent_en">Silent</string>
+    <string name="max_all_btn">सभी फुल करें</string>
+    <string name="max_all_btn_en">Max All</string>
+    <string name="restore_btn">वापस लाएँ</string>
+    <string name="restore_btn_en">Restore</string>
+    <string name="dnd_card_title">DND अनुमति चाहिए</string>
+    <string name="dnd_card_title_en">DND Access Required</string>
+    <string name="dnd_card_desc">रिंगटोन और साइलेंट मोड बदलने के लिए सिस्टम अनुमति दें।</string>
+    <string name="dnd_card_desc_en">Grant access to control ringtone and silent mode.</string>
+    <string name="dnd_card_btn">अनुमति दें</string>
+    <string name="dnd_card_btn_en">Open Settings</string>
+
+    <!-- High Boost Dialog -->
+    <string name="warning_title">सुनने और स्पीकर की सुरक्षा</string>
+    <string name="warning_title_en">Hearing &amp; Speaker Safety</string>
+    <string name="warning_body">140%% से ज़्यादा वॉल्यूम लंबे समय तक सुनने से कानों को नुकसान या छोटे फ़ोन स्पीकर में डिस्टॉर्शन हो सकता है। क्या आप %1$d%% पर आगे बढ़ना चाहते हैं?</string>
+    <string name="warning_body_en">Listening above 140%% for long periods may strain your ears or distort small phone speakers. Continue to %1$d%%?</string>
+    <string name="warning_confirm">समझ गया, आगे बढ़ें</string>
+    <string name="warning_confirm_en">Continue Safely</string>
+    <string name="warning_cancel">वापस जाएँ</string>
+    <string name="warning_cancel_en">Cancel</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">सेटिंग्स व सुरक्षा</string>
+    <string name="settings_title_en">Settings &amp; Safety</string>
+    <string name="setting_max_cap">अधिकतम बूस्ट सीमा</string>
+    <string name="setting_max_cap_en">Max Boost Limit</string>
+    <string name="setting_max_cap_sub">स्पीकर बचाने के लिए सुरक्षित लिमिट चुनें</string>
+    <string name="setting_max_cap_sub_en">Limit peak output to protect speakers</string>
+    <string name="setting_auto_safe">हेडफ़ोन सुरक्षा</string>
+    <string name="setting_auto_safe_en">Headphone Auto-Safe</string>
+    <string name="setting_auto_safe_sub">हेडफ़ोन जुड़ते ही अतिरिक्त बूस्ट कम करे</string>
+    <string name="setting_auto_safe_sub_en">Lower extra boost when headphones connect</string>
+    <string name="setting_bg_service">बैकग्राउंड में चालू रखें</string>
+    <string name="setting_bg_service_en">Keep Active in Background</string>
+    <string name="setting_bg_service_sub">अन्य ऐप्स के लिए नोटिफिकेशन के साथ बूस्ट रखें</string>
+    <string name="setting_bg_service_sub_en">Run persistent media service notification</string>
+    <string name="setting_language">भाषा / Language</string>
+    <string name="setting_language_en">Language / भाषा</string>
+    <string name="setting_lang_hi">हिन्दी</string>
+    <string name="setting_lang_en">English</string>
+    <string name="setting_theme">थीम</string>
+    <string name="setting_theme_en">Theme</string>
+    <string name="setting_theme_dark">डार्क</string>
+    <string name="setting_theme_dark_en">Dark</string>
+    <string name="setting_theme_light">लाइट</string>
+    <string name="setting_theme_light_en">Light</string>
+    <string name="diagnostics_title">ऑडियो हार्डवेयर स्थिति</string>
+    <string name="diagnostics_title_en">Audio Hardware Status</string>
+    <string name="diag_loudness">लाउडनेस बूस्टर</string>
+    <string name="diag_loudness_en">Loudness Enhancer</string>
+    <string name="diag_eq">इक्वलाइज़र इंजन</string>
+    <string name="diag_eq_en">Equalizer Engine</string>
+    <string name="diag_bass">बास बूस्ट इंजन</string>
+    <string name="diag_bass_en">BassBoost Engine</string>
+    <string name="diag_virt">3D वर्चुअलाइज़र</string>
+    <string name="diag_virt_en">Virtualizer Engine</string>
+    <string name="diag_supported">सक्रिय</string>
+    <string name="diag_supported_en">Supported</string>
+    <string name="diag_fallback">सैंपल मोड</string>
+    <string name="diag_fallback_en">Sample Only</string>
+    <string name="diag_sample_rate">सैंपल रेट</string>
+    <string name="diag_sample_rate_en">Sample Rate</string>
+    <string name="diag_refresh">दोबारा जांचें</string>
+    <string name="diag_refresh_en">Recheck Engine</string>
+    <string name="close_cd">बंद करें</string>
+    <string name="close_cd_en">Close</string>
+
+    <!-- Snackbars -->
+    <string name="snack_dnd">रिंगटोन बदलने के लिए DND अनुमति चालू करें</string>
+    <string name="snack_dnd_en">Enable DND access to change ringtone/silent mode</string>
+    <string name="snack_headphone_safe">हेडफ़ोन जुड़े • सुरक्षा के लिए बूस्ट कम किया गया</string>
+    <string name="snack_headphone_safe_en">Headphones detected • Boost reduced for ear safety</string>
+    <string name="snack_max_all">सभी उपलब्ध चैनल अधिकतम कर दिए गए</string>
+    <string name="snack_max_all_en">All available volume channels maximized</string>
+    <string name="snack_restored">पिछले वॉल्यूम स्तर वापस आ गए</string>
+    <string name="snack_restored_en">Previous volume levels restored</string>
+    <string name="snack_boost_reset">बूस्ट रीसेट किया गया (100%)</string>
+    <string name="snack_boost_reset_en">Boost reset to normal (100%)</string>
+    <string name="snack_eq_reset">इक्वलाइज़र फ़्लैट कर दिया गया</string>
+    <string name="snack_eq_reset_en">Equalizer reset to flat</string>
+    <string name="snack_service_on">बैकग्राउंड बूस्ट सेवा चालू हो गई</string>
+    <string name="snack_service_on_en">Background boost service started</string>
+    <string name="snack_service_off">बैकग्राउंड बूस्ट सेवा बंद हो गई</string>
+    <string name="snack_service_off_en">Background boost service stopped</string>
+    <string name="snack_notif_denied">बैकग्राउंड सेवा के लिए नोटिफिकेशन अनुमति ज़रूरी है</string>
+    <string name="snack_notif_denied_en">Notification permission is required for background service</string>
+    <string name="snack_call_protected">कॉल वॉल्यूम सुरक्षा के लिए अलग से बदलें</string>
+    <string name="snack_call_protected_en">Adjust call volume directly for ear safety</string>
+</resources>

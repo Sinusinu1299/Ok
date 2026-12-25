@@ -1,0 +1,6 @@
+{
+  "name": "आवाज़ बूस्ट",
+  "description": "एंड्रॉइड वॉल्यूम बूस्टर, 5-बैंड इक्वलाइज़र, बास बूस्ट और सभी ऑडियो चैनल कंट्रोलर।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
